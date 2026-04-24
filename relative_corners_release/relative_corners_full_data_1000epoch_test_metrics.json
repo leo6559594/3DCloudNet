@@ -1,0 +1,39 @@
+{
+  "variant": "relative_corners_baseline",
+  "checkpoint_path": "D:\\DSAI Proj\\Proj(new)\\mdl_windows_jupyter_bundle\\relative_corners_full_data_1000epoch_best.pt",
+  "history_path": "D:\\DSAI Proj\\Proj(new)\\mdl_windows_jupyter_bundle\\relative_corners_full_data_1000epoch_history.json",
+  "best_metrics_from_training": {
+    "step": 10350,
+    "epoch": 230,
+    "train_splits": [
+      "train",
+      "val"
+    ],
+    "train_loss": 0.4529489948928068,
+    "train_corner_loss": 0.030962126370933322,
+    "train_iou_loss": 0.7851899994744195,
+    "train_mean_iou": 0.21481001377105713,
+    "train_bbox_hits@0.5": 98.0,
+    "train_bbox_hit_rate@0.5": 0.13611111044883728,
+    "train_max_iou": 0.854402482509613,
+    "test_loss": 0.5049056112766266,
+    "test_corner_loss": 0.05640103816986084,
+    "test_iou_loss": 0.9534101843833923,
+    "test_mean_iou": 0.04658979922533035,
+    "test_bbox_hits@0.5": 2.0,
+    "test_bbox_hit_rate@0.5": 0.02500000037252903,
+    "test_max_iou": 0.5520003437995911
+  },
+  "evaluated_splits": [
+    "test"
+  ],
+  "test_metrics": {
+    "loss": 0.5049056112766266,
+    "corner_loss": 0.05640103816986084,
+    "iou_loss": 0.9534101843833923,
+    "mean_iou": 0.04658979922533035,
+    "bbox_hits@0.5": 2.0,
+    "bbox_hit_rate@0.5": 0.02500000037252903,
+    "max_iou": 0.5520003437995911
+  }
+}
